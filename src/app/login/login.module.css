@@ -1,0 +1,42 @@
+body{
+    background-color: aliceblue;
+    display: flex;
+}
+
+.loginContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    height: 100vh;
+    background-color: black;
+    width: 450px;
+}
+
+.loginContainer input{
+    color: black;
+    background-color: white;
+    gap: 10px;
+    column-gap: 10px;
+    padding: 10px;
+    width: 80%;
+    height: 50px;
+    border-radius: 5px;
+    border: none;
+}
+
+.loginContainer button{
+    width: 80%;
+    height: 50px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(255, 0, 0);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.tit {
+  font-family: 'Montserrat', sans-serif;
+}

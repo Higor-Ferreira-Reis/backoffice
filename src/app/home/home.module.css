@@ -1,0 +1,96 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.baner{
+    background-color: black;
+    margin-top: 20px;
+    height: 391px;
+    overflow: hidden;
+}
+.baner img{
+    display:flex;
+    flex-direction: row;
+    width: 500px;
+    height: 400px;
+    margin-left: 0px;
+    object-fit: cover;
+}
+.baner p{
+    display: grid;
+    place-items: center;
+    height: 50vh;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    margin-left: 450px;
+    margin-top: 20px;
+    width: 25%;
+}
+
+.dash{
+    display: flex;
+    flex-direction: row;
+    margin: 20px;
+    gap:10px
+
+}
+
+.dashboard{
+    background-color:black;
+    height: 270px;
+    width: 30%;
+    border-radius: 8px;
+    
+}
+
+.dashboard2{
+    display:flex;
+    flex-direction: column;
+    background-color: black;
+    width: 70%;
+    height: 270px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.dashboard h1{
+    margin:20px
+}
+
+.line{
+    background-color: rgb(231, 0, 0);
+    width: 89%;
+    height: 10px;
+    margin: 20px;
+    border-radius: 50px;
+    border-color: white;
+}
+.line2{
+    background-color: rgb(231, 0, 0);
+    width: 60%;
+    height: 10px;
+    margin: 20px;
+    border-radius: 50px;
+}
+.line3{
+    background-color: rgb(231, 0, 0);
+    width: 50%;
+    height: 10px;
+    margin: 20px;
+    border-radius: 50px;
+}
+
+.dashboard2 h3{
+margin-top: 20px;
+margin-left: 20px;
+font-size:medium;
+}
+
+
+    
+
+
+
